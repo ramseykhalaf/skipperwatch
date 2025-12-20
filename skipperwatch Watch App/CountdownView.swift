@@ -10,12 +10,13 @@ import SwiftUI
 struct CountdownView: View {
     let startTime: Date
     @State private var timeRemaining: TimeInterval = 0
+    @State private var currentTime = Date()
     @State private var timer: Timer?
     
     private var currentTimeString: String {
         let formatter = DateFormatter()
         formatter.timeStyle = .medium
-        return formatter.string(from: Date())
+        return formatter.string(from: currentTime)
     }
     
     private var countdownString: String {
@@ -34,18 +35,30 @@ struct CountdownView: View {
     }
     
     var body: some View {
-        VStack(spacing: 10) {
-            Text(countdownString)
-                .font(.system(size: 48, weight: .bold, design: .rounded))
-                .monospacedDigit()
-                .foregroundColor(timeRemaining <= 0 ? .green : .primary)
-            
+        VStack(spacing: 0) {
+            // Current time anchored to top
             Text(currentTimeString)
-                .font(.caption)
-                .foregroundColor(.secondary)
+                .font(.system(size: 28, weight: .semibold, design: .rounded))
+                .monospacedDigit()
+                .foregroundColor(.primary)
+                .frame(maxWidth: .infinity, alignment: .center)
+                .padding(.top)
+            
+            // Remaining space with centered countdown
+            VStack {
+                Spacer()
+                
+                Text(countdownString)
+                    .font(.system(size: 48, weight: .bold, design: .rounded))
+                    .monospacedDigit()
+                    .foregroundColor(timeRemaining <= 0 ? .green : .primary)
+                
+                Spacer()
+            }
         }
         .padding()
         .onAppear {
+            currentTime = Date()
             updateTimeRemaining()
             startTimer()
         }
@@ -56,6 +69,7 @@ struct CountdownView: View {
     
     private func updateTimeRemaining() {
         timeRemaining = startTime.timeIntervalSinceNow
+        currentTime = Date()
     }
     
     private func startTimer() {

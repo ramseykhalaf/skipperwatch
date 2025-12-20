@@ -9,6 +9,8 @@ import SwiftUI
 
 struct TimePickerView: View {
     @Binding var selectedTime: Date
+    @State private var currentTime = Date()
+    @State private var timer: Timer?
     
     private var todayRange: ClosedRange<Date> {
         let calendar = Calendar.current
@@ -21,23 +23,62 @@ struct TimePickerView: View {
         return startOfDay...endOfDay
     }
     
+    private var currentTimeString: String {
+        let formatter = DateFormatter()
+        formatter.timeStyle = .medium
+        return formatter.string(from: currentTime)
+    }
+    
     var body: some View {
-        VStack {
-            Text("Select Start Time")
-                .font(.headline)
+        VStack(spacing: 0) {
+            // Current time anchored to top
+            Text(currentTimeString)
+                .font(.system(size: 24, weight: .semibold, design: .rounded))
+                .monospacedDigit()
+                .foregroundColor(.primary)
+                .frame(maxWidth: .infinity, alignment: .center)
                 .padding(.top)
             
-            DatePicker(
-                "Start Time",
-                selection: $selectedTime,
-                in: todayRange,
-                displayedComponents: [.hourAndMinute]
-            )
-            .datePickerStyle(.wheel)
-            .labelsHidden()
-            .frame(maxHeight: .infinity)
+            // Remaining space with centered content
+            VStack {
+                Spacer()
+                
+                VStack {
+                    Text("Select Start Time")
+                        .font(.headline)
+                    
+                    DatePicker(
+                        "Start Time",
+                        selection: $selectedTime,
+                        in: todayRange,
+                        displayedComponents: [.hourAndMinute]
+                    )
+                    .datePickerStyle(.wheel)
+                    .labelsHidden()
+                }
+                
+                Spacer()
+            }
         }
         .padding()
+        .onAppear {
+            currentTime = Date()
+            startTimer()
+        }
+        .onDisappear {
+            stopTimer()
+        }
+    }
+    
+    private func startTimer() {
+        timer = Timer.scheduledTimer(withTimeInterval: 1.0, repeats: true) { _ in
+            currentTime = Date()
+        }
+    }
+    
+    private func stopTimer() {
+        timer?.invalidate()
+        timer = nil
     }
 }
 
