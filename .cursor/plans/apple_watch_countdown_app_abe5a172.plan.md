@@ -39,17 +39,15 @@ Build a native WatchOS app using SwiftUI with two screens: a time picker and a c
 Xcode has generated a WatchOS app structure at the project root. Files are located in:
 
 - `skipperwatch Watch App/` - Main app target directory
-  - `skipperwatchApp.swift` - Main app entry point (already exists, no changes needed)
-  - `ContentView.swift` - Root view (already exists with template code, needs replacement)
-  - `TimePickerView.swift` - First screen for selecting start time (needs to be created)
-  - `CountdownView.swift` - Second screen displaying countdown and current time (needs to be created)
-  - `Assets.xcassets/` - Asset catalog (already exists)
-
+- `skipperwatchApp.swift` - Main app entry point (already exists, no changes needed)
+- `ContentView.swift` - Root view (already exists with template code, needs replacement)
+- `TimePickerView.swift` - First screen for selecting start time (needs to be created)
+- `CountdownView.swift` - Second screen displaying countdown and current time (needs to be created)
+- `Assets.xcassets/` - Asset catalog (already exists)
 - `skipperwatch Watch AppTests/` - Test target directory
-  - `skipperwatch_Watch_AppTests.swift` - Unit tests using Swift Testing framework (already exists)
-
+- `skipperwatch_Watch_AppTests.swift` - Unit tests using Swift Testing framework (already exists)
 - `skipperwatch Watch AppUITests/` - UI test target directory
-  - UI test files (already exist)
+- UI test files (already exist)
 
 ## Implementation Details
 
@@ -102,6 +100,8 @@ Timer updates every second → Calculate remaining time → Display countdown �
 User presses Digital Crown button again → Toggle back to TimePickerView
 ```
 
+
+
 ### 6. UI/UX Considerations
 
 - Use WatchOS native design patterns (large, readable text)
@@ -132,4 +132,3 @@ User presses Digital Crown button again → Toggle back to TimePickerView
 - Test target: `skipperwatch Watch AppTests` (Swift Testing)
 - UI Test target: `skipperwatch Watch AppUITests` (XCTest)
 - All source files should be added to the `skipperwatch Watch App` target in Xcode
-- File paths in plan are relative to project root
