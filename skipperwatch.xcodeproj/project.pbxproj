@@ -1,0 +1,671 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		013DA70A2EF754E2004A6487 /* skipperwatch Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 013DA7092EF754E2004A6487 /* skipperwatch Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		013DA70B2EF754E2004A6487 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 013DA6FD2EF754E2004A6487 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 013DA7082EF754E2004A6487;
+			remoteInfo = "skipperwatch Watch App";
+		};
+		013DA7192EF754E3004A6487 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 013DA6FD2EF754E2004A6487 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 013DA7082EF754E2004A6487;
+			remoteInfo = "skipperwatch Watch App";
+		};
+		013DA7232EF754E3004A6487 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 013DA6FD2EF754E2004A6487 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 013DA7082EF754E2004A6487;
+			remoteInfo = "skipperwatch Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		013DA72F2EF754E3004A6487 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				013DA70A2EF754E2004A6487 /* skipperwatch Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		013DA7032EF754E2004A6487 /* skipperwatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = skipperwatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		013DA7092EF754E2004A6487 /* skipperwatch Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "skipperwatch Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		013DA7182EF754E3004A6487 /* skipperwatch Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "skipperwatch Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		013DA7222EF754E3004A6487 /* skipperwatch Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "skipperwatch Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		013DA70D2EF754E2004A6487 /* skipperwatch Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "skipperwatch Watch App";
+			sourceTree = "<group>";
+		};
+		013DA71B2EF754E3004A6487 /* skipperwatch Watch AppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "skipperwatch Watch AppTests";
+			sourceTree = "<group>";
+		};
+		013DA7252EF754E3004A6487 /* skipperwatch Watch AppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "skipperwatch Watch AppUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		013DA7062EF754E2004A6487 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		013DA7152EF754E3004A6487 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		013DA71F2EF754E3004A6487 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		013DA6FC2EF754E2004A6487 = {
+			isa = PBXGroup;
+			children = (
+				013DA70D2EF754E2004A6487 /* skipperwatch Watch App */,
+				013DA71B2EF754E3004A6487 /* skipperwatch Watch AppTests */,
+				013DA7252EF754E3004A6487 /* skipperwatch Watch AppUITests */,
+				013DA7042EF754E2004A6487 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		013DA7042EF754E2004A6487 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				013DA7032EF754E2004A6487 /* skipperwatch.app */,
+				013DA7092EF754E2004A6487 /* skipperwatch Watch App.app */,
+				013DA7182EF754E3004A6487 /* skipperwatch Watch AppTests.xctest */,
+				013DA7222EF754E3004A6487 /* skipperwatch Watch AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		013DA7022EF754E2004A6487 /* skipperwatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 013DA7302EF754E3004A6487 /* Build configuration list for PBXNativeTarget "skipperwatch" */;
+			buildPhases = (
+				013DA7012EF754E2004A6487 /* Resources */,
+				013DA72F2EF754E3004A6487 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				013DA70C2EF754E2004A6487 /* PBXTargetDependency */,
+			);
+			name = skipperwatch;
+			packageProductDependencies = (
+			);
+			productName = skipperwatch;
+			productReference = 013DA7032EF754E2004A6487 /* skipperwatch.app */;
+			productType = "com.apple.product-type.application.watchapp2-container";
+		};
+		013DA7082EF754E2004A6487 /* skipperwatch Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 013DA72C2EF754E3004A6487 /* Build configuration list for PBXNativeTarget "skipperwatch Watch App" */;
+			buildPhases = (
+				013DA7052EF754E2004A6487 /* Sources */,
+				013DA7062EF754E2004A6487 /* Frameworks */,
+				013DA7072EF754E2004A6487 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				013DA70D2EF754E2004A6487 /* skipperwatch Watch App */,
+			);
+			name = "skipperwatch Watch App";
+			packageProductDependencies = (
+			);
+			productName = "skipperwatch Watch App";
+			productReference = 013DA7092EF754E2004A6487 /* skipperwatch Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		013DA7172EF754E3004A6487 /* skipperwatch Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 013DA7332EF754E3004A6487 /* Build configuration list for PBXNativeTarget "skipperwatch Watch AppTests" */;
+			buildPhases = (
+				013DA7142EF754E3004A6487 /* Sources */,
+				013DA7152EF754E3004A6487 /* Frameworks */,
+				013DA7162EF754E3004A6487 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				013DA71A2EF754E3004A6487 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				013DA71B2EF754E3004A6487 /* skipperwatch Watch AppTests */,
+			);
+			name = "skipperwatch Watch AppTests";
+			packageProductDependencies = (
+			);
+			productName = "skipperwatch Watch AppTests";
+			productReference = 013DA7182EF754E3004A6487 /* skipperwatch Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		013DA7212EF754E3004A6487 /* skipperwatch Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 013DA7362EF754E3004A6487 /* Build configuration list for PBXNativeTarget "skipperwatch Watch AppUITests" */;
+			buildPhases = (
+				013DA71E2EF754E3004A6487 /* Sources */,
+				013DA71F2EF754E3004A6487 /* Frameworks */,
+				013DA7202EF754E3004A6487 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				013DA7242EF754E3004A6487 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				013DA7252EF754E3004A6487 /* skipperwatch Watch AppUITests */,
+			);
+			name = "skipperwatch Watch AppUITests";
+			packageProductDependencies = (
+			);
+			productName = "skipperwatch Watch AppUITests";
+			productReference = 013DA7222EF754E3004A6487 /* skipperwatch Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		013DA6FD2EF754E2004A6487 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					013DA7022EF754E2004A6487 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					013DA7082EF754E2004A6487 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					013DA7172EF754E3004A6487 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 013DA7082EF754E2004A6487;
+					};
+					013DA7212EF754E3004A6487 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 013DA7082EF754E2004A6487;
+					};
+				};
+			};
+			buildConfigurationList = 013DA7002EF754E2004A6487 /* Build configuration list for PBXProject "skipperwatch" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 013DA6FC2EF754E2004A6487;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 013DA7042EF754E2004A6487 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				013DA7022EF754E2004A6487 /* skipperwatch */,
+				013DA7082EF754E2004A6487 /* skipperwatch Watch App */,
+				013DA7172EF754E3004A6487 /* skipperwatch Watch AppTests */,
+				013DA7212EF754E3004A6487 /* skipperwatch Watch AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		013DA7012EF754E2004A6487 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		013DA7072EF754E2004A6487 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		013DA7162EF754E3004A6487 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		013DA7202EF754E3004A6487 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		013DA7052EF754E2004A6487 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		013DA7142EF754E3004A6487 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		013DA71E2EF754E3004A6487 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		013DA70C2EF754E2004A6487 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 013DA7082EF754E2004A6487 /* skipperwatch Watch App */;
+			targetProxy = 013DA70B2EF754E2004A6487 /* PBXContainerItemProxy */;
+		};
+		013DA71A2EF754E3004A6487 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 013DA7082EF754E2004A6487 /* skipperwatch Watch App */;
+			targetProxy = 013DA7192EF754E3004A6487 /* PBXContainerItemProxy */;
+		};
+		013DA7242EF754E3004A6487 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 013DA7082EF754E2004A6487 /* skipperwatch Watch App */;
+			targetProxy = 013DA7232EF754E3004A6487 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		013DA72A2EF754E3004A6487 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = HZS67ZUBTE;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		013DA72B2EF754E3004A6487 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = HZS67ZUBTE;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		013DA72D2EF754E3004A6487 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HZS67ZUBTE;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = skipperwatch;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ramseykhalaf.skipperwatch.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.4;
+			};
+			name = Debug;
+		};
+		013DA72E2EF754E3004A6487 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HZS67ZUBTE;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = skipperwatch;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ramseykhalaf.skipperwatch.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.4;
+			};
+			name = Release;
+		};
+		013DA7312EF754E3004A6487 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HZS67ZUBTE;
+				INFOPLIST_KEY_CFBundleDisplayName = skipperwatch;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ramseykhalaf.skipperwatch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		013DA7322EF754E3004A6487 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HZS67ZUBTE;
+				INFOPLIST_KEY_CFBundleDisplayName = skipperwatch;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ramseykhalaf.skipperwatch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		013DA7342EF754E3004A6487 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HZS67ZUBTE;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ramseykhalaf.skipperwatch-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/skipperwatch Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/skipperwatch Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 11.4;
+			};
+			name = Debug;
+		};
+		013DA7352EF754E3004A6487 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HZS67ZUBTE;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ramseykhalaf.skipperwatch-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/skipperwatch Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/skipperwatch Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.4;
+			};
+			name = Release;
+		};
+		013DA7372EF754E3004A6487 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HZS67ZUBTE;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ramseykhalaf.skipperwatch-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "skipperwatch Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 11.4;
+			};
+			name = Debug;
+		};
+		013DA7382EF754E3004A6487 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HZS67ZUBTE;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ramseykhalaf.skipperwatch-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "skipperwatch Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.4;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		013DA7002EF754E2004A6487 /* Build configuration list for PBXProject "skipperwatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				013DA72A2EF754E3004A6487 /* Debug */,
+				013DA72B2EF754E3004A6487 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		013DA72C2EF754E3004A6487 /* Build configuration list for PBXNativeTarget "skipperwatch Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				013DA72D2EF754E3004A6487 /* Debug */,
+				013DA72E2EF754E3004A6487 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		013DA7302EF754E3004A6487 /* Build configuration list for PBXNativeTarget "skipperwatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				013DA7312EF754E3004A6487 /* Debug */,
+				013DA7322EF754E3004A6487 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		013DA7332EF754E3004A6487 /* Build configuration list for PBXNativeTarget "skipperwatch Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				013DA7342EF754E3004A6487 /* Debug */,
+				013DA7352EF754E3004A6487 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		013DA7362EF754E3004A6487 /* Build configuration list for PBXNativeTarget "skipperwatch Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				013DA7372EF754E3004A6487 /* Debug */,
+				013DA7382EF754E3004A6487 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 013DA6FD2EF754E2004A6487 /* Project object */;
+}
