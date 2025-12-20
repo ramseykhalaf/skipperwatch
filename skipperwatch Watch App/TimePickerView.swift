@@ -33,12 +33,13 @@ struct TimePickerView: View {
         VStack(spacing: 0) {
             // Current time anchored to top
             Text(currentTimeString)
-                .font(.system(size: 24, weight: .semibold, design: .rounded))
+                .font(.system(size: 48, weight: .regular, design: .monospaced))
                 .monospacedDigit()
+                .tracking(2)
                 .foregroundColor(.primary)
                 .minimumScaleFactor(0.3)
                 .lineLimit(1)
-                .frame(maxWidth: .infinity, alignment: .center)
+                .frame(maxWidth: .infinity, alignment: .trailing)
                 .padding(.top)
             
             // Remaining space with centered content

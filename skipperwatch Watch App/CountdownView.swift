@@ -29,8 +29,8 @@ struct CountdownView: View {
         if timeRemaining <= 0 {
             return String(format: "+%d:%02d:%02d", hours, minutes, seconds)
         } else {
-            // Before start time, show countdown
-            return String(format: "%d:%02d:%02d", hours, minutes, seconds)
+            // Before start time, show countdown with "-" prefix
+            return String(format: "-%d:%02d:%02d", hours, minutes, seconds)
         }
     }
     
@@ -38,12 +38,13 @@ struct CountdownView: View {
         VStack(spacing: 0) {
             // Current time anchored to top
             Text(currentTimeString)
-                .font(.system(size: 48, weight: .semibold, design: .rounded))
+                .font(.system(size: 48, weight: .regular, design: .monospaced))
                 .monospacedDigit()
+                .tracking(2)
                 .foregroundColor(.primary)
                 .minimumScaleFactor(0.3)
                 .lineLimit(1)
-                .frame(maxWidth: .infinity, alignment: .center)
+                .frame(maxWidth: .infinity, alignment: .trailing)
                 .padding(.top)
             
             // Remaining space with centered countdown
@@ -51,12 +52,13 @@ struct CountdownView: View {
                 Spacer()
                 
                 Text(countdownString)
-                    .font(.system(size: 48, weight: .bold, design: .rounded))
+                    .font(.system(size: 48, weight: .regular, design: .monospaced))
                     .monospacedDigit()
-                    .foregroundColor(timeRemaining <= 0 ? .green : .primary)
+                    .tracking(2)
+                    .foregroundColor(timeRemaining <= 0 ? .green : .red)
                     .minimumScaleFactor(0.3)
                     .lineLimit(1)
-                    .frame(maxWidth: .infinity)
+                    .frame(maxWidth: .infinity, alignment: .trailing)
                 
                 Spacer()
             }
