@@ -36,6 +36,8 @@ struct TimePickerView: View {
                 .font(.system(size: 24, weight: .semibold, design: .rounded))
                 .monospacedDigit()
                 .foregroundColor(.primary)
+                .minimumScaleFactor(0.3)
+                .lineLimit(1)
                 .frame(maxWidth: .infinity, alignment: .center)
                 .padding(.top)
             
