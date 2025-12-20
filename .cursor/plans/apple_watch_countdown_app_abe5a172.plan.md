@@ -131,4 +131,3 @@ User presses Digital Crown button again → Toggle back to TimePickerView
 - Main app target: `skipperwatch Watch App` (directory at root level)
 - Test target: `skipperwatch Watch AppTests` (Swift Testing)
 - UI Test target: `skipperwatch Watch AppUITests` (XCTest)
-- All source files should be added to the `skipperwatch Watch App` target in Xcode

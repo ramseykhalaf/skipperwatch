@@ -41,6 +41,8 @@ struct CountdownView: View {
                 .font(.system(size: 48, weight: .semibold, design: .rounded))
                 .monospacedDigit()
                 .foregroundColor(.primary)
+                .minimumScaleFactor(0.3)
+                .lineLimit(1)
                 .frame(maxWidth: .infinity, alignment: .center)
                 .padding(.top)
             
@@ -52,6 +54,9 @@ struct CountdownView: View {
                     .font(.system(size: 48, weight: .bold, design: .rounded))
                     .monospacedDigit()
                     .foregroundColor(timeRemaining <= 0 ? .green : .primary)
+                    .minimumScaleFactor(0.3)
+                    .lineLimit(1)
+                    .frame(maxWidth: .infinity)
                 
                 Spacer()
             }
