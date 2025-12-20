@@ -3,7 +3,7 @@ name: Apple Watch Countdown App
 overview: Create a SwiftUI Apple Watch app with a time picker screen (using Digital Crown) and a countdown screen showing hours/minutes/seconds plus current time. The selected time will be persisted.
 todos:
   - id: setup_project
-    content: Create project structure with SkipperWatchApp.swift, ContentView.swift, TimePickerView.swift, and CountdownView.swift
+    content: Update existing ContentView.swift and create TimePickerView.swift and CountdownView.swift in "skipperwatch Watch App" directory at project root
     status: pending
   - id: time_picker
     content: Implement TimePickerView with DatePicker (wheel style) restricted to today, defaulting to 10 minutes in the future, with AppStorage persistence
@@ -36,36 +36,48 @@ Build a native WatchOS app using SwiftUI with two screens: a time picker and a c
 
 ## Project Structure
 
-Create a standard WatchOS app structure:
+Xcode has generated a WatchOS app structure at the project root. Files are located in:
 
-- `SkipperWatchApp.swift` - Main app entry point
-- `TimePickerView.swift` - First screen for selecting start time
-- `CountdownView.swift` - Second screen displaying countdown and current time
-- `ContentView.swift` - Root view managing mode toggle between time selection and countdown
+- `skipperwatch Watch App/` - Main app target directory
+  - `skipperwatchApp.swift` - Main app entry point (already exists, no changes needed)
+  - `ContentView.swift` - Root view (already exists with template code, needs replacement)
+  - `TimePickerView.swift` - First screen for selecting start time (needs to be created)
+  - `CountdownView.swift` - Second screen displaying countdown and current time (needs to be created)
+  - `Assets.xcassets/` - Asset catalog (already exists)
+
+- `skipperwatch Watch AppTests/` - Test target directory
+  - `skipperwatch_Watch_AppTests.swift` - Unit tests using Swift Testing framework (already exists)
+
+- `skipperwatch Watch AppUITests/` - UI test target directory
+  - UI test files (already exist)
 
 ## Implementation Details
 
-### 1. App Entry Point (`SkipperWatchApp.swift`)
+### 1. App Entry Point (`skipperwatchApp.swift`)
 
-- Initialize SwiftUI app with `@main` attribute
-- Set up app lifecycle and navigation
+- File already exists at `skipperwatch Watch App/skipperwatchApp.swift`
+- App struct is named `skipperwatch_Watch_AppApp`
+- Already has `@main` attribute and WindowGroup setup
+- No changes needed - it already calls `ContentView()`
 
 ### 2. Content View (`ContentView.swift`)
 
+- File already exists at `skipperwatch/skipperwatch Watch App/ContentView.swift` with template code
+- Replace template content with:
 - Manage app mode state (time selection vs countdown) using `@State` variable (enum: `.timeSelection` or `.countdown`)
-- Handle Digital Crown button press to toggle between modes
-- Use `WKExtendedRuntimeSession` or focus-based approach to detect crown button press
-- Alternatively, use a simple tap gesture on the view as a fallback for crown button detection
-- Conditionally display `TimePickerView` or `CountdownView` based on current mode using `if-else` or `switch`
+- Handle mode switching via tap gesture (most reliable on WatchOS)
+- Conditionally display `TimePickerView` or `CountdownView` based on current mode using `switch`
 - Default to time selection mode (`.timeSelection`) on app launch
-- Ensure timer in CountdownView pauses/resumes appropriately when switching modes
+- Use `@AppStorage` to persist selected start time
+- Ensure timer in CountdownView pauses/resumes appropriately when switching modes (handled by `onAppear`/`onDisappear`)
 
 ### 3. Time Picker View (`TimePickerView.swift`)
 
+- Create new file at `skipperwatch Watch App/TimePickerView.swift`
 - Use `DatePicker` with `.wheel` style (supports Digital Crown scrolling)
-- Restrict selection to today's date only
+- Restrict selection to today's date only using `in:` parameter with date range
 - Default to 10 minutes into the future from current time
-- Store selected time using `@AppStorage` for persistence
+- Accept `@Binding` for selected time (managed by ContentView with `@AppStorage`)
 - Display when in time selection mode
 
 ### 4. Countdown View (`CountdownView.swift`)
@@ -90,8 +102,6 @@ Timer updates every second → Calculate remaining time → Display countdown �
 User presses Digital Crown button again → Toggle back to TimePickerView
 ```
 
-
-
 ### 6. UI/UX Considerations
 
 - Use WatchOS native design patterns (large, readable text)
@@ -100,15 +110,26 @@ User presses Digital Crown button again → Toggle back to TimePickerView
 - Use appropriate WatchOS colors and fonts
 - Support both watch sizes (40mm/44mm, 41mm/45mm, 49mm)
 
-## Files to Create
+## Files to Modify/Create
 
-1. `SkipperWatchApp.swift` - App entry point
-2. `ContentView.swift` - Root navigation view
-3. `TimePickerView.swift` - Time selection screen
-4. `CountdownView.swift` - Countdown display screen
+1. `skipperwatch/skipperwatch Watch App/skipperwatchApp.swift` - Already exists, no changes needed
+2. `skipperwatch/skipperwatch Watch App/ContentView.swift` - Already exists, replace template code
+3. `skipperwatch/skipperwatch Watch App/TimePickerView.swift` - **Create new file**
+4. `skipperwatch/skipperwatch Watch App/CountdownView.swift` - **Create new file**
 
 ## Technical Stack
 
 - SwiftUI for UI
 - WatchOS 9.0+ (or latest stable)
 - `@AppStorage` for persistence
+- `Timer` for countdown updates
+- Swift Testing framework (already configured in test target)
+
+## Project Structure Notes
+
+- Project root: `/Users/ramseykhalaf/Projects/ramseykhalaf/skipperwatch/`
+- Main app target: `skipperwatch Watch App` (directory at root level)
+- Test target: `skipperwatch Watch AppTests` (Swift Testing)
+- UI Test target: `skipperwatch Watch AppUITests` (XCTest)
+- All source files should be added to the `skipperwatch Watch App` target in Xcode
+- File paths in plan are relative to project root
