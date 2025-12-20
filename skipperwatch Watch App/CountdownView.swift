@@ -38,7 +38,7 @@ struct CountdownView: View {
         VStack(spacing: 0) {
             // Current time anchored to top
             Text(currentTimeString)
-                .font(.system(size: 28, weight: .semibold, design: .rounded))
+                .font(.system(size: 48, weight: .semibold, design: .rounded))
                 .monospacedDigit()
                 .foregroundColor(.primary)
                 .frame(maxWidth: .infinity, alignment: .center)
